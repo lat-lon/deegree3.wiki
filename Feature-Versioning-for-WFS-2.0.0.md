@@ -19,7 +19,7 @@ psql -h localhost -U deegree transactiontest -c "SELECT * FROM versions.pgvsinit
 psql -h localhost -U deegree transactiontest -f ./insertTransactionTestData.sql
 ```
 
-Use the attached scripts to setup the test database, insert testdata and the extension pgVersion for PostgreSQL. The attached scripts to setup pgVersion bases on the extension from Horst Duester [2].
+Use the attached scripts [2] to setup the test database, insert testdata and the extension pgVersion for PostgreSQL. The attached scripts to setup pgVersion bases on the extension from Horst Duester [3].
 
 In the SQLFeatureStore VersionMapping must be configured as follows:
 ```
@@ -165,4 +165,6 @@ xsi:schemaLocation="http://www.opengis.net/wfs/2.0 http://schemas.opengis.net/wf
 
 [1] https://github.com/lat-lon/deegree3/tree/deegree-3.4-featureVersioning
 
-[2] https://github.com/sourcepole/pgversion
+[2] https://gist.github.com/dstenger/1b86441ee8a6f2e85dbf3733da8d1f94
+
+[3] https://github.com/sourcepole/pgversion
